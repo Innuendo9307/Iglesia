@@ -2,7 +2,7 @@ import './globals.css';
 import Header from '@components/Header';
 
 export const metadata = {
-  title: 'Iglesia Esperanza Viva',
+  title: 'Iglesia Fuente de Salvación',
   description: 'Sitio oficial de la iglesia',
 };
 

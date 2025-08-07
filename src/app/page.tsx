@@ -1,12 +1,13 @@
 'use client';
 
+import { siteConfig } from '@/config/siteConfig';
 import './globals.css';
 import Header from '@components/Header';
 
 import { useEffect, useState } from 'react';
 
 const API_KEY = 'ec1dad6d31f3c543f20c0788b5c70e71';
-const BIBLE_ID = 'de4e12af7f28f599-02'; 
+const BIBLE_ID = '592420522e16049f-01'; 
 
 
 const versiculosIds = [
@@ -55,7 +56,7 @@ export default function Home() {
     <main className="bg-gradient-to-b from-white to-blue-50 min-h-screen px-4 md:px-10 py-10">
       {/* Hero */}
       <section className="text-center mb-16">
-        <h1 className="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Bienvenido a Iglesia Esperanza Viva</h1>
+        <h1 className="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Bienvenido a la {siteConfig.churchName}</h1>
         <p className="text-lg text-gray-700 max-w-3xl mx-auto">
           Una comunidad cristiana centrada en el amor de Dios, la enseñanza bíblica y el crecimiento espiritual.
         </p>

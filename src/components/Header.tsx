@@ -1,5 +1,7 @@
 'use client';
 
+import { siteConfig } from '@/config/siteConfig';
+
 import Link from 'next/link';
 
 export default function Header() {
@@ -18,7 +20,7 @@ export default function Header() {
           >
             <path strokeLinecap="round" strokeLinejoin="round" d="M12 2v20m6-10H6" />
           </svg>
-          Iglesia Esperanza Viva
+          {siteConfig.churchName}
         </Link>
 
         {/* Navegación */}
