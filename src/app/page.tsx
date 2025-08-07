@@ -6,9 +6,9 @@ import Header from '@components/Header';
 import { useEffect, useState } from 'react';
 
 const API_KEY = 'ec1dad6d31f3c543f20c0788b5c70e71';
-const BIBLE_ID = '592420522e16049f-01'; // RVC
+const BIBLE_ID = 'de4e12af7f28f599-02'; 
 
-// Lista de IDs válidos de versículos
+
 const versiculosIds = [
   "GEN.1.1", "GEN.1.3", "EXO.14.14", "LEV.19.18", "NUM.6.24", "DEU.6.5", "JOS.1.9", "1SA.16.7", "2SA.22.31", "1KI.8.61",
   "2KI.6.16", "1CH.16.11", "2CH.7.14", "JOB.19.25", "PSA.1.1", "PSA.23.1", "PSA.27.1", "PSA.34.8", "PSA.46.1", "PSA.51.10",
@@ -20,10 +20,7 @@ const versiculosIds = [
   "1CO.10.13", "1CO.13.4", "2CO.5.17", "2CO.12.9", "GAL.2.20", "GAL.5.22", "EPH.2.8", "EPH.4.32", "PHI.1.6", "PHI.2.3",
   "PHI.4.6", "PHI.4.13", "COL.3.2", "COL.3.23", "1TH.5.16", "2TI.1.7", "2TI.3.16", "HEB.4.12", "HEB.10.23", "HEB.11.1",
   "HEB.13.5", "JAM.1.2", "JAM.1.5", "JAM.4.7", "1PE.2.9", "1PE.3.15", "1PE.5.7", "1JN.1.9", "1JN.4.8", "1JN.4.19", "REV.3.20",
-  "REV.21.4",
-
-  // Versículos adicionales por capítulo para completar 200
-  "GEN.1.2", "GEN.1.4", "GEN.2.1", "GEN.2.2", "GEN.3.1", "GEN.3.2", "GEN.4.1", "GEN.4.2", "GEN.5.1", "GEN.5.2",
+  "REV.21.4",  "GEN.1.2", "GEN.1.4", "GEN.2.1", "GEN.2.2", "GEN.3.1", "GEN.3.2", "GEN.4.1", "GEN.4.2", "GEN.5.1", "GEN.5.2",
   "EXO.1.1", "EXO.1.2", "EXO.2.1", "EXO.2.2", "EXO.3.1", "EXO.3.2", "EXO.4.1", "EXO.4.2", "EXO.5.1", "EXO.5.2",
   "PSA.1.2", "PSA.1.3", "PSA.2.1", "PSA.2.2", "PSA.3.1", "PSA.3.2", "PSA.4.1", "PSA.4.2", "PSA.5.1", "PSA.5.2",
   "PRO.1.1", "PRO.1.2", "PRO.2.1", "PRO.2.2", "PRO.3.1", "PRO.3.2", "PRO.4.1", "PRO.4.2", "PRO.5.1", "PRO.5.2",
